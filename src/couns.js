@@ -1,11 +1,10 @@
 import React, { useState, useRef } from 'react';
-import './couns.css'; // Assuming you create a separate CSS file for the styles
+import './couns.css'; 
 
 export default function Couns() {
-  const [activeSection, setActiveSection] = useState('inpersonal'); // default to 'inpersonal'
+  const [activeSection, setActiveSection] = useState('inpersonal');
   const [isVideoCallStarted, setIsVideoCallStarted] = useState(false);
 
-  // Refs for video elements
   const localVideoRef = useRef(null);
   const remoteVideoRef = useRef(null);
 
@@ -15,45 +14,36 @@ export default function Couns() {
 
   const startVideoCall = async () => {
     try {
-      // Get user media (camera and microphone)
       const stream = await navigator.mediaDevices.getUserMedia({
         video: true,
         audio: true,
       });
 
-      // Assign the local stream to the local video element
       if (localVideoRef.current) {
         localVideoRef.current.srcObject = stream;
       }
 
-      // Create a peer connection (for WebRTC)
       const peerConnection = new RTCPeerConnection();
 
-      // Add the local stream to the peer connection
       stream.getTracks().forEach((track) => {
         peerConnection.addTrack(track, stream);
       });
 
-      // Listen for remote tracks
       peerConnection.ontrack = (event) => {
         if (remoteVideoRef.current) {
           remoteVideoRef.current.srcObject = event.streams[0];
         }
       };
 
-      // Set up ICE Candidate handling
       peerConnection.onicecandidate = (event) => {
         if (event.candidate) {
-          // You would need to send the ICE candidates to the remote peer via your signaling server
           console.log('ICE Candidate:', event.candidate);
         }
       };
 
-      // Create an offer to initiate the connection
       const offer = await peerConnection.createOffer();
       await peerConnection.setLocalDescription(offer);
 
-      // Send the offer to the remote peer via your signaling server (not implemented here)
       console.log('Offer:', offer);
 
       setIsVideoCallStarted(true);

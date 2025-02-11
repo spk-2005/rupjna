@@ -2,7 +2,6 @@ import { initializeApp } from "firebase/app";
 import { getAuth, GoogleAuthProvider, FacebookAuthProvider } from "firebase/auth";
 import { getStorage } from "firebase/storage";
 
-// Your Firebase configuration
 const firebaseConfig = {
     apiKey: "AIzaSyDTWm_7Bz0W3HNFfb-BcmilzBJ7omuSwc8",
     authDomain: "hackathon-b56b3.firebaseapp.com",

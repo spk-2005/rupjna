@@ -1,4 +1,4 @@
-/* Counselling Container */
+
 .counselling-container {
     width: 100%;
     max-width: 800px;
@@ -6,7 +6,6 @@
     font-family: Arial, sans-serif;
   }
   
-  /* Styling for the sections list */
   .counselling-container .sections-list {
     list-style: none;
     padding: 0;
@@ -27,8 +26,7 @@
     color: white;
     border-radius: 4px;
   }
-  
-  /* Styling for the sections */
+
   .counselling-container .section {
     display: none;
     padding: 20px;
@@ -39,10 +37,9 @@
   }
   
   .counselling-container #inpersonal-section {
-    display: block; /* By default, this section will show */
+    display: block; 
   }
   
-  /* Form styling */
   .counselling-container  form {
     display: flex;
     flex-direction: column;
@@ -65,7 +62,6 @@
     margin-right: 10px;
   }
   
-  /* Video Call Container */
   .video-call-container {
     display: flex;
     justify-content: space-between;

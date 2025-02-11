@@ -1,7 +1,7 @@
 const AirtableAPI = () => {
-    const name = sessionStorage.getItem('usname');  // Get the name from sessionStorage
+    const name = sessionStorage.getItem('usname');  
     const [stepData, setStepData] = useState([]);
-    const [loading, setLoading] = useState(true);  // Loading state
+    const [loading, setLoading] = useState(true);  
   
     useEffect(() => {
       const fetchStepData = async () => {

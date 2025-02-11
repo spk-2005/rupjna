@@ -3,16 +3,15 @@ import { Navigate, useNavigate } from 'react-router-dom';
 import './marketplace.css';
 
 export default function Marketplace() {
-  const [status, setStatus] = useState(null); // State to store the status
-  const navigate = useNavigate(); // Use useNavigate hook
-
+  const [status, setStatus] = useState(null); 
+  const navigate = useNavigate();
   const storedEmail = sessionStorage.getItem('email');
   const storedName = sessionStorage.getItem('usname');
   const apiKey = 'pataRZ3DHSFEkG4y5.990679aa58294bb7876ba2b2450d1c3b79ef7c49cf4754557f69d0e5e07e2061';
   const apiurl = `https://api.airtable.com/v0/appfQNmAs6vTN5iAn/sign`;
 
   useEffect(() => {
-    if (!storedName|| !storedEmail) return; // Prevent fetch if not signed in
+    if (!storedName|| !storedEmail) return; 
 
     const fetchStatus = async () => {
       try {
@@ -48,7 +47,6 @@ export default function Marketplace() {
     console.log("User Email:", storedEmail);
   }, [status]);
 
-  // If user is not signed in, prompt them to sign up or sign in
   if (!storedName || !storedEmail) {
     return (
       <div style={{ color: 'red', fontSize: '18px', fontWeight: 'bold', textAlign: 'center', marginTop: '20px' }}>
@@ -59,7 +57,7 @@ export default function Marketplace() {
   }
 
   if (status === null) {
-    return <div>Loading...</div>; // Show loading while fetching status
+    return <div>Loading...</div>; 
   }
 
   return (

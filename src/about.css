@@ -1,7 +1,7 @@
 #main-about-section {
   position: relative;
   width: 100%;
-  min-height: 100vh; /* Ensure it takes the full height of the viewport */
+  min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -9,24 +9,24 @@
 
 #main-about-section::before {
   content: "";
-  position: fixed; /* Fix it to cover the entire page */
+  position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
   height: 100vh;
   background-image: url('image.png'); 
-  background-size: cover; /* Ensure it covers the entire area */
+  background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  opacity: 1; /* Adjust for visibility */
-  z-index: -1; /* Place behind content */
+  opacity: 1; 
+  z-index: -1;
 }
 
 #about-section {
   position: relative;
   padding: 20px;
   font-family: 'Arial', sans-serif;
-  background: rgba(255, 255, 255, 0.8); /* Add a semi-transparent white background for readability */
+  background: rgba(255, 255, 255, 0.8);
   border-radius: 10px;
   max-width: 90%;
   text-align: center;

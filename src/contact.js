@@ -4,14 +4,11 @@ import "./contact.css";
 const Contact = () => {
   return (
     <div className="contact-page">
-      {/* Contact Title */}
       <section className="contact-title">
         <h1>Contact Us</h1>
       </section>
 
-      {/* Contact Information and Map Section */}
       <section className="contact-info">
-        {/* Left side: Contact Details and Working Hours */}
         <div className="contact-left">
           <div className="contact-card">
             <h2>Contact Details</h2>
@@ -29,7 +26,6 @@ const Contact = () => {
           </div>
         </div>
 
-        {/* Right side: Location Map */}
         <div className="contact-right">
           <h2>Our Location</h2><iframe 
   src="https://www.google.com/maps/embed?pb=..." 
@@ -41,8 +37,6 @@ const Contact = () => {
 
         </div>
       </section>
-
-      {/* FAQ Section */}
       <section className="faq-section">
         <h2>Frequently Asked Questions</h2>
         <div className="faq-cards">
@@ -62,8 +56,7 @@ const Contact = () => {
             <h3>Is my health data safe?</h3>
             <p>Absolutely. We follow strict data protection policies and comply with HIPAA regulations to ensure your data is secure and confidential.</p>
           </div>
-          
-          {/* New FAQ Entries */}
+        
           <div className="faq-card">
             <h3>How can I cancel or reschedule my appointment?</h3>
             <p>You can cancel or reschedule your appointment through the link in your confirmation email or by contacting our office directly at least 24 hours in advance.</p>

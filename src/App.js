@@ -8,8 +8,6 @@ import top from './top.png';
 import About from './about';
 import Contact from './contact';
 import Dashboard from './dashboard';
-import Resouce from './resouce';
-import Selfasses from './selfasses';
 import Register from './register';
 import Marketplace from './marketplace';
 import FarmingGuidance from './farmingguidence';
@@ -42,8 +40,6 @@ function App() {
             <Route path="/about" element={<About />} /> 
             <Route path="/dashboard" element={<Dashboard />} /> 
             <Route path="/contact" element={<Contact />} /> 
-            <Route path="/resouce" element={<Resouce/>} />
-            <Route path="/selfasses" element={<Selfasses/>} />
         <Route path="/register" element={<Register/>} />
         <Route path="/marketplace" element={<Marketplace/>} />
         <Route path="/farmingguidance" element={<FarmingGuidance/>} />

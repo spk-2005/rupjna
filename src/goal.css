@@ -1,4 +1,4 @@
-/* Goal Section */
+
 #get-section {
   display: flex;
   flex-direction: column;
@@ -12,7 +12,6 @@
   padding: 20px;
 }
 
-/* Headings */
 #get-section h1 {
   font-size: 32px;
   margin-bottom: 10px;
@@ -24,7 +23,6 @@
   line-height: 1.5;
 }
 
-/* Common Button Styling */
 #get-section button {
   background: #fff;
   color: #007bff;
@@ -45,7 +43,6 @@
   color: white;
 }
 
-/* Responsive Design */
 @media (max-width: 480px) {
   #get-section {
     padding: 10px;

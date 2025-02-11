@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom';
 
 import './buyying.css';
 export default function Buyying() {
-  const { category } = useParams(); // Get the category from the URL
+  const { category } = useParams();
   let products = [];
 
   switch (category) {

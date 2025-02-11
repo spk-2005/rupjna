@@ -2,7 +2,7 @@
     position: relative;
     width: 100%;
     min-height: 100vh;
-    background-image: url('image.png'); /* Replace with an AI-related background image */
+    background-image: url('image.png'); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -14,7 +14,7 @@
   #ai-insights-section {
     padding: 20px;
     font-family: 'Arial', sans-serif;
-    background: rgba(255, 255, 255, 0.9); /* Semi-transparent for readability */
+    background: rgba(255, 255, 255, 0.9);
     border-radius: 10px;
     width: 80%;
     max-width: 900px;
@@ -54,7 +54,7 @@
     margin-bottom: 10px;
   }
   
-  /* Mobile responsiveness */
+  
   @media (max-width: 768px) {
     #ai-insights-section {
       width: 90%;

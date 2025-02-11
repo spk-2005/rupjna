@@ -15,12 +15,11 @@
   #userdetails h1 {
     font-size: 1.5rem;
     margin-bottom: 1rem;
-    color: #0077cc; /* Primary blue for headings */
+    color: #0077cc; 
   }
   
-  /* Analyze Button */
   #userdetails button {
-    background: #ffea00; /* Blue button background */
+    background: #ffea00; 
     color: rgb(0, 0, 0);
     border: 1px solid grey !important;
     border: none;
@@ -33,29 +32,28 @@
   }
   
   #userdetails button:hover {
-    background: #ffea0092; /* Darker blue on hover */
+    background: #ffea0092;
   }
   #userdetails button:focus, .close-button:focus {
     outline: none;
-    box-shadow: 0 0 0 3px rgba(0, 119, 204, 0.5); /* Light blue focus ring */
+    box-shadow: 0 0 0 3px rgba(0, 119, 204, 0.5);
   }
   
   #userdetails button:hover, .close-button:hover {
-    transform: scale(1.05); /* Slight scaling on hover */
+    transform: scale(1.05); 
   }
   
   #up {
     margin-top: 20px;
   }
   
-  /* Popup Styling */
   .popup {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    background: rgba(0, 0, 0, 0.5); 
     display: flex;
     justify-content: center;
     align-items: center;
@@ -63,7 +61,7 @@
   }
   
   .popup-content {
-    background: #ffffff; /* White card for popup */
+    background: #ffffff; 
     padding: 2rem;
     border-radius: 10px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
@@ -74,7 +72,7 @@
   
   .close-button {
     margin-top: 0px;
-    background: #ff5252; /* Red close button */
+    background: #ff5252; 
     color: white;
     border: none;
     padding: 10px 20px;
@@ -85,10 +83,9 @@
   }
   
   .close-button:hover {
-    background: #e03e3e; /* Darker red on hover */
+    background: #e03e3e; 
   }
   
-  /* Responsive Design */
   @media (max-width: 600px) {
     #userdetails h1 {
       font-size: 1.2rem;
