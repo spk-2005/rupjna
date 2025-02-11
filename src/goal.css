@@ -1,0 +1,67 @@
+/* Goal Section */
+#get-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: 0px 8px 16px grey;
+  background: linear-gradient(135deg, #007bff, #00bcd4);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Headings */
+#get-section h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+#get-section p {
+  font-size: 18px;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+/* Common Button Styling */
+#get-section button {
+  background: #fff;
+  color: #007bff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  margin: 10px;
+  width: 200px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+#get-section button:hover {
+  background: #0056b3;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  #get-section {
+    padding: 10px;
+  }
+
+  #get-section h1 {
+    font-size: 24px;
+  }
+
+  #get-section p {
+    font-size: 16px;
+  }
+
+  #get-section button {
+    font-size: 16px;
+    padding: 10px;
+    width: 180px;
+  }
+}

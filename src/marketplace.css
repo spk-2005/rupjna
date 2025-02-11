@@ -1,0 +1,94 @@
+/* marketplace.css */
+#marketplace-section {
+    background-color: #f4f4f9;
+    padding: 40px;
+    text-align: center;
+  }
+  
+  .marketplace-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  #marketplace-section h1 {
+    font-size: 2.5rem;
+    color: #2e7d32;
+    margin-bottom: 15px;
+  }
+  
+  #marketplace-section p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 30px;
+  }
+  
+  .action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  #marketplace-section span {
+    cursor: pointer;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .buy {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .sell {
+    background-color: #ff9800;
+    color: white;
+  }
+  
+  #marketplace-section span:hover {
+    transform: translateY(-5px);
+  }
+  
+  #marketplace-section span:active {
+    transform: translateY(2px);
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    #marketplace-section h1 {
+      font-size: 2rem;
+    }
+  
+    #marketplace-section p {
+      font-size: 1rem;
+    }
+  
+    .action-buttons {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    #marketplace-section span {
+      width: 100%;
+      padding: 15px;
+      font-size: 1.1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    #marketplace-section h1 {
+      font-size: 1.8rem;
+    }
+  
+    #marketplace-section p {
+      font-size: 0.9rem;
+    }
+  
+    #marketplace-section span {
+      font-size: 1rem;
+    }
+  }
+  

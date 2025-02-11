@@ -1,0 +1,102 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+  }
+  
+  /* Navbar Styles */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #2f8d46;
+    color: white;
+  }
+  
+  .navbar .logo h2 {
+    font-size: 1.8em;
+  }
+  
+  .navbar .search-bar input {
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    width: 250px;
+  }
+  
+  /* Categories Section */
+  .categories {
+    margin: 20px;
+  }
+  
+  .categories h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+  }
+  
+  .categories ul {
+    list-style-type: none;
+  }
+  
+  .categories ul li {
+    font-size: 1.2em;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .categories ul li:hover {
+    background-color: #e2e2e2;
+  }
+  
+  .categories ul li strong {
+    color: #2f8d46;
+    font-weight: bold;
+  }
+  
+  /* Media Queries for Responsiveness */
+  @media (max-width: 768px) {
+    .navbar {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .navbar .logo h2 {
+      margin-bottom: 10px;
+    }
+  
+    .navbar .search-bar input {
+      width: 80%;
+      margin: 10px 0;
+    }
+  
+    .categories {
+      padding: 15px;
+    }
+  
+    .categories ul li {
+      font-size: 1em;
+      padding: 8px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .navbar .search-bar input {
+      width: 90%;
+    }
+  
+    .categories ul li {
+      font-size: 0.9em;
+    }
+  }
+  

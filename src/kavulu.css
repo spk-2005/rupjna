@@ -1,0 +1,76 @@
+#kavulu-main {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('image.png'); /* Replace with your image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  #kavulu-section {
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+    background: rgba(255, 255, 255, 0.8); /* Semi-transparent for readability */
+    border-radius: 10px;
+    width: 80%;
+    max-width: 900px;
+    text-align: center;
+  }
+  
+  #kavulu-section h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+  }
+  
+  #kavulu-section p {
+    line-height: 1.6;
+    color: #34495e;
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  #kavulu-section h2 {
+    color: #16a085;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+  
+  #kavulu-section ul {
+    line-height: 1.8;
+    color: #34495e;
+    font-size: 18px;
+    padding-left: 20px;
+    margin-bottom: 20px;
+    text-align: left;
+  }
+  
+  #kavulu-section ul li {
+    margin-bottom: 10px;
+  }
+  
+  /* Mobile responsiveness */
+  @media (max-width: 768px) {
+    #kavulu-section {
+      width: 90%;
+      padding: 15px;
+    }
+  
+    #kavulu-section h1 {
+      font-size: 24px;
+    }
+  
+    #kavulu-section p, 
+    #kavulu-section ul li {
+      font-size: 16px;
+    }
+  
+    #kavulu-section h2 {
+      font-size: 20px;
+    }
+  }
+  

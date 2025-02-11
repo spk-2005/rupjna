@@ -1,0 +1,82 @@
+/* Apply styles to the register section */
+#register-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  /* Form container */
+  #register-section div {   
+    padding: 20px;
+    border-radius: 10px;    
+    max-width: 400px;
+    width: 100%;
+  }
+  
+  /* Input fields */
+  #register-section input,
+  #register-section label {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
+  /* Input styling */
+  #register-section input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  /* Gender input - inline display */
+  #register-section label {
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  #register-section input[type="email"]:disabled {
+    color:rgba(128, 128, 128, 0.403);
+  }
+  /* Styling radio buttons */
+  #register-section input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+  }
+  
+  /* Submit button */
+  #register-section button {
+    width: 100%;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  #register-section button:hover {
+    background: #0056b3;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 480px) {
+    #register-section div {
+      padding: 15px;
+    }
+    
+    #register-section input {
+      font-size: 14px;
+    }
+  
+    #register-section button {
+      font-size: 16px;
+      padding: 10px;
+    }
+  }
+  

@@ -1,0 +1,80 @@
+.buyying-section {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+  }
+  
+  .buyying-section h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+  
+  .buyying-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .buyying-section ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s;
+  }
+  
+  .buyying-section ul li:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .buyying-section ul li button {
+    padding: 8px 15px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .buyying-section ul li button:hover {
+    background-color: #218838;
+  }
+  
+  @media (max-width: 768px) {
+    .buyying-section h3 {
+      font-size: 1.5rem;
+    }
+  
+    .buyying-section ul li {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 15px;
+    }
+  
+    .buyying-section ul li button {
+      width: 100%;
+      margin-top: 10px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .buyying-section h3 {
+      font-size: 1.3rem;
+    }
+  
+    .buyying-section ul li {
+      font-size: 0.9rem;
+    }
+  
+    .buyying-section ul li button {
+      font-size: 1rem;
+      padding: 10px;
+    }
+  }
+  
